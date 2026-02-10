@@ -1,0 +1,28 @@
+{
+  "name": "ci-team-extensions",
+  "displayName": "ci-team-extensions",
+  "description": "Extensions that are suggested for ci team members",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "github.copilot",
+    "dbaeumer.vscode-eslint",
+    "sonarsource.sonarlint-vscode",
+    "esbenp.prettier-vscode",
+    "pascalreitermann93.vscode-yaml-sort",
+    "stoplight.spectral",
+    "42crunch.vscode-openapi",
+    "arjun.swagger-viewer",
+    "hashicorp.terraform",
+    "redhat.vscode-yaml",
+    "mhutchie.git-graph",
+    "eamodio.gitlens",
+    "github.vscode-codeql",
+    "amazonwebservices.aws-toolkit-vscode"
+  ]
+}
