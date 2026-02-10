@@ -3,6 +3,9 @@
   "displayName": "ci-team-extensions",
   "description": "Extensions that are suggested for ci team members",
   "version": "0.0.1",
+  "repository": {
+    "url": "fikretellek/ci-team-extensions"
+  },
   "engines": {
     "vscode": "^1.109.0"
   },
